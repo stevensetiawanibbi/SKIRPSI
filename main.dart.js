@@ -84810,7 +84810,7 @@ p=A.c([new A.b7(0,B.G,A.an(B.d.aC(25.5),B.a2.B()>>>16&255,B.a2.B()>>>8&255,B.a2.
 o=m.f
 n=o>0
 o=n?"Sistem mendeteksi ada "+o+" barang yang menyentuh batas kritis (Restock/Kosong). Silakan periksa halaman Notifikasi atau Inventori untuk detail lebih lanjut.":"Semua stok barang dalam kondisi aman. Tidak ada barang yang menyentuh batas Reorder Point (ROP)."
-s=A.qB(A.dv(A.c([B.Xv,B.cN,B.XR,B.cM,r,B.cM,A.cM(l,A.dv(A.c([B.PP,B.Gs,A.bv(o,l,l,l,A.eV(l,l,n?B.ju:B.ny,l,l,l,l,l,l,l,l,16,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],s),B.aN,B.E,B.S),B.q,l,l,new A.c8(B.j,l,l,q,p,l,B.V),l,l,l,B.eX,l,l,1/0)],s),B.aN,B.E,B.S),B.ck,B.af)}return A.uL(l,B.d2,s)},
+s=A.qB(A.dv(A.c([B.Xw,B.cN,B.XR,B.cM,r,B.cM,A.cM(l,A.dv(A.c([B.PP,B.Gs,A.bv(o,l,l,l,A.eV(l,l,n?B.ju:B.ny,l,l,l,l,l,l,l,l,16,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],s),B.aN,B.E,B.S),B.q,l,l,new A.c8(B.j,l,l,q,p,l,B.V),l,l,l,B.eX,l,l,1/0)],s),B.aN,B.E,B.S),B.ck,B.af)}return A.uL(l,B.d2,s)},
 xj(a,b,c,d){var s=null,r=A.cx(16),q=B.d.aC(25.5),p=A.c([new A.b7(0,B.G,A.an(q,B.a2.B()>>>16&255,B.a2.B()>>>8&255,B.a2.B()&255),B.co,10)],t.V),o=t.p
 return A.cM(s,A.dv(A.c([A.f4(A.c([A.bv(a,s,s,s,B.UE,s,s),A.axb(A.an(q,d.B()>>>16&255,d.B()>>>8&255,d.B()&255),A.kN(c,d,s,20),20)],o),B.Q,B.fh,B.S,s),B.cs,A.bv(b,s,s,s,A.eV(s,s,d,s,s,s,s,s,s,s,s,32,s,s,B.aj,s,s,!0,s,s,s,s,s,s,s,s),s,s)],o),B.aN,B.E,B.S),B.q,s,s,new A.c8(B.j,s,s,r,p,s,B.V),s,s,s,B.eX,s,s,s)}}
 A.am0.prototype={
@@ -84871,12 +84871,12 @@ h=A.cx(16)
 s=A.c([new A.b7(0,B.G,A.an(B.d.aC(25.5),B.a2.B()>>>16&255,B.a2.B()>>>8&255,B.a2.B()&255),B.co,10)],t.V)
 r=k.w
 q=k.x
-p=A.yM(B.XF,!1,new A.aoy(k))
-o=A.yM(B.Xy,!1,new A.aoz(k))
-n=A.yM(B.Xx,!0,new A.aoA(k))
-m=A.yM(B.XH,!0,new A.aoB(k))
+p=A.yM(B.XG,!1,new A.aoy(k))
+o=A.yM(B.Xz,!1,new A.aoz(k))
+n=A.yM(B.Xy,!0,new A.aoA(k))
+m=A.yM(B.XI,!0,new A.aoB(k))
 l=t.p
-m=A.c([p,o,n,m,A.yM(A.f4(A.c([B.Xz,B.RN,new A.ui(new A.aoC(),new A.aoD(k),"Filter Status EWS",A.kN(B.HD,k.r==="Semua"?B.a2:B.aa,j,18),j,t.iX)],l),B.Q,B.E,B.S,j),!1,j),A.yM(B.Xl,!1,new A.aoE(k)),B.G8],t.UR)
+m=A.c([p,o,n,m,A.yM(A.f4(A.c([B.XA,B.RN,new A.ui(new A.aoC(),new A.aoD(k),"Filter Status EWS",A.kN(B.HD,k.r==="Semua"?B.a2:B.aa,j,18),j,t.iX)],l),B.Q,B.E,B.S,j),!1,j),A.yM(B.Xl,!1,new A.aoE(k)),B.G8],t.UR)
 n=A.Y(g).i("a5<1,kt>")
 p=A.a0(new A.a5(g,new A.aoF(k),n),n.i("ao.E"))
 return A.uL(j,B.d2,A.qB(A.dv(A.c([B.XM,B.cN,B.XL,B.cM,i,B.c3,A.cM(j,A.qB(new A.Kj(m,r,q,j,j,p,A.aLK(m),j),j,B.aQ),B.q,j,j,new A.c8(B.j,j,j,h,s,j,B.V),j,j,j,B.eX,j,j,1/0)],l),B.aN,B.E,B.S),B.ck,B.af))},
@@ -85031,7 +85031,7 @@ $S:114}
 A.aoe.prototype={
 $2(a,b){var s=this,r=null,q=s.c,p=s.d,o=s.e,n=s.f,m=t.p,l=A.qB(A.cH(A.dv(A.c([A.nF(r,B.bm,!1,r,!0,B.y,r,A.rv(),q,r,r,r,r,r,2,B.Ie,B.a1,!0,r,!0,r,!1,r,B.bb,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.cj,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.ap,r,B.cv,r,r,r,r),B.cs,A.nF(r,B.bm,!1,r,!0,B.y,r,A.rv(),p,r,r,r,r,r,2,B.Ih,B.a1,!0,r,!0,r,!1,r,B.bb,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.cj,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.ap,r,B.cv,r,r,r,r),B.cs,A.f4(A.c([A.eK(A.nF(r,B.bm,!1,r,!0,B.y,r,A.rv(),o,r,r,r,r,r,2,B.If,B.a1,!0,r,!0,r,!1,r,B.bb,r,r,r,r,B.m6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.cj,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.ap,r,B.cv,r,r,r,r),1),B.dp,A.eK(A.nF(r,B.bm,!1,r,!0,B.y,r,A.rv(),n,r,r,r,r,r,2,B.Ig,B.a1,!0,r,!0,r,!1,r,B.bb,r,r,r,r,B.m6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.cj,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.ap,r,B.cv,r,r,r,r),1)],m),B.Q,B.E,B.S,r)],m),B.Q,B.E,B.bx),r,400),r,B.af),k=s.a,j=A.Da(B.AU,k.a?r:new A.aoc(a),r),i=A.a39(r,r,B.aa,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),h=k.a
 q=h?r:new A.aod(k,s.b,b,o,s.r,n,q,p,a)
-return A.awY(A.c([j,A.a38(h?B.An:B.Xu,q,i)],m),l,B.Xm)},
+return A.awY(A.c([j,A.a38(h?B.An:B.Xv,q,i)],m),l,B.Xm)},
 $S:115}
 A.aoc.prototype={
 $0(){A.f2(this.a,!1).lM(null)
@@ -85097,7 +85097,7 @@ $S:114}
 A.aok.prototype={
 $2(a,b){var s=null,r=this.c,q=A.bv('Apakah Anda yakin ingin menghapus "'+A.j(r.h(0,"nama"))+'" dari sistem? Tindakan ini akan menghapus data secara permanen dari database.',s,s,s,s,s,s),p=this.a,o=A.Da(B.AU,p.a?s:new A.aoi(a),s),n=A.a39(s,s,B.aG,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s),m=p.a
 r=m?s:new A.aoj(p,this.b,b,r,a)
-return A.awY(A.c([o,A.a38(m?B.An:B.XI,r,n)],t.p),q,B.PR)},
+return A.awY(A.c([o,A.a38(m?B.An:B.XJ,r,n)],t.p),q,B.PR)},
 $S:115}
 A.aoi.prototype={
 $0(){A.f2(this.a,!1).lM(null)
@@ -85269,7 +85269,7 @@ s=t.s
 r=t.N
 q=t.z
 p=t.w_
-o=A.a0(new A.aw(A.c([A.a3(["title","Dashboard","icon",B.HA,"page",B.G7,"allowed",A.c(["owner","staff admin"],s)],r,q),A.a3(["title","Transaksi","icon",B.HR,"page",B.Y1,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Manajemen Inventori","icon",B.HH,"page",B.Iz,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Riwayat Transaksi","icon",B.HF,"page",B.Y2,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Riwayat Notifikasi","icon",B.HN,"page",B.Nd,"allowed",A.c(["owner","staff admin"],s)],r,q)],t.H7),new A.apa(l),p),p.i("y.E"))
+o=A.a0(new A.aw(A.c([A.a3(["title","Dashboard","icon",B.HA,"page",B.G7,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Transaksi","icon",B.HR,"page",B.Y1,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Manajemen Inventori","icon",B.HH,"page",B.Iz,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Riwayat Transaksi","icon",B.HF,"page",B.Y2,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q),A.a3(["title","Riwayat Notifikasi","icon",B.HN,"page",B.Nd,"allowed",A.c(["owner","staff admin","staff gudang"],s)],r,q)],t.H7),new A.apa(l),p),p.i("y.E"))
 s=l.w
 r=l.r
 q=t.p
@@ -85497,12 +85497,12 @@ r=t.p
 s=A.c([A.f4(A.c([l,A.eK(A.mJ(!1,p,!0,A.cM(p,A.fg(A.bv("+ Input Barang Baru",p,p,p,A.eV(p,p,m?B.j:B.a2,p,p,p,p,p,p,p,p,p,p,p,B.aj,p,p,!0,p,p,p,p,p,p,p,p),p,p),p,p),B.q,p,p,new A.c8(k,p,s,B.BT,p,p,B.V),p,p,p,B.oj,p,p,p),p,!0,p,p,p,p,p,p,p,p,p,p,new A.atO(q),p,p,p,p,p,p,p),1)],r),B.Q,B.E,B.S,p),B.cM],r)
 if(q.d){m=A.an(13,B.aa.B()>>>16&255,B.aa.B()>>>8&255,B.aa.B()&255)
 l=A.cx(8)
-s.push(A.dv(A.c([A.cM(p,B.PQ,B.q,p,p,new A.c8(m,p,A.oy(B.h0),l,p,p,B.V),p,p,p,B.hm,p,p,p),B.c3,q.N1("Nama Barang Baru","Contoh: Susu UHT 1L",B.kL,q.as),B.c3,q.N1("Kategori Barang","Contoh: Bahan Baku",B.oV,q.at),B.c3,q.xi("Stok Awal (Unit)","0",B.oY,q.z,!0),B.c3,B.hi,B.cs,B.XJ,B.cs,A.f4(A.c([A.eK(q.xi("Lead Time (Hari)","Contoh: 3",B.Hw,q.ax,!0),1),B.dp,A.eK(q.xi("Safety Stock","Contoh: 10",B.HP,q.ay,!0),1)],r),B.Q,B.E,B.S,p)],r),B.aN,B.E,B.S))}else s.push(q.a5r())
+s.push(A.dv(A.c([A.cM(p,B.PQ,B.q,p,p,new A.c8(m,p,A.oy(B.h0),l,p,p,B.V),p,p,p,B.hm,p,p,p),B.c3,q.N1("Nama Barang Baru","",B.kL,q.as),B.c3,q.N1("Kategori Barang","",B.oV,q.at),B.c3,q.xi("Stok Awal (Unit)","",B.oY,q.z,!0),B.c3,B.hi,B.cs,B.Xs,B.cs,A.f4(A.c([A.eK(q.xi("Lead Time (Hari)","",B.Hw,q.ax,!0),1),B.dp,A.eK(q.xi("Safety Stock","",B.HP,q.ay,!0),1)],r),B.Q,B.E,B.S,p)],r),B.aN,B.E,B.S))}else s.push(q.a5r())
 s.push(B.cM)
 m=A.a39(p,p,B.aa,p,p,p,p,p,p,p,p,p,p,p,new A.cG(A.cx(8),B.n),p,p,p,p,p)
 l=q.f
 k=l?p:q.gahG()
-s.push(A.cH(A.a38(l?B.RP:B.XA,k,m),50,1/0))
+s.push(A.cH(A.a38(l?B.RP:B.XB,k,m),50,1/0))
 return A.uL(new A.xG(B.Xo,0,B.z,new A.UJ(p,p,1/0,56),p),B.d2,A.qB(A.fg(A.cM(p,A.dv(s,B.aN,B.E,B.S),B.q,p,B.Cd,new A.c8(B.j,p,p,o,n,p,B.V),p,p,p,B.ck,p,p,p),p,p),B.ck,B.af))},
 a5r(){var s,r=this,q=null,p=r.e?A.an(13,B.aG.B()>>>16&255,B.aG.B()>>>8&255,B.aG.B()&255):A.an(13,B.bn.B()>>>16&255,B.bn.B()>>>8&255,B.bn.B()&255),o=A.cx(8),n=r.e,m=A.oy(n?B.nA:B.o_),l=n?"BARANG KELUAR (OUT)":"BARANG MASUK (IN)"
 l=A.bv(l,q,q,q,A.eV(q,q,n?B.aG:B.bn,q,q,q,q,q,q,q,q,q,q,q,B.aj,q,q,!0,q,q,q,q,q,q,q,q),q,q)
@@ -85513,7 +85513,7 @@ l=A.oy(B.h0)
 s=t.p
 p=A.f4(A.c([m,B.Al,A.cM(q,A.tu(q,q,q,B.I9,q,q,r.gahZ(),q,q,q,"Buka Daftar Lengkap & Filter"),B.q,q,q,new A.c8(B.fV,q,l,p,q,q,B.V),q,52,q,q,q,q,q)],s),B.aN,B.E,B.S,q)
 l=r.x
-return A.dv(A.c([o,B.c3,B.XQ,B.cN,p,B.c3,r.a5t("Kategori Barang",l==null?"Pilih barang terlebih dahulu":l,B.oV,!0),B.c3,r.xi("Jumlah Transaksi (Unit)","0",B.oY,r.z,!0)],s),B.aN,B.E,B.S)},
+return A.dv(A.c([o,B.c3,B.XQ,B.cN,p,B.c3,r.a5t("Kategori Barang",l==null?"Pilih barang terlebih dahulu":l,B.oV,!0),B.c3,r.xi("Jumlah Transaksi","",B.oY,r.z,!0)],s),B.aN,B.E,B.S)},
 a5s(){return new A.xM(new A.ato(),new A.atp(this),new A.atq(this),new A.atr(this),null,t.U0)},
 ai_(){var s,r,q={}
 q.a="Abjad A-Z"
@@ -85608,7 +85608,7 @@ p=A.a0(new A.a5(A.c(["Abjad A-Z","Abjad Z-A","Stok Terbanyak"],t.s),new A.atz(),
 o=t.p
 r=A.f4(A.c([B.Xp,A.cM(n,new A.p_(A.aBN(B.I1,!1,p,new A.atA(new A.atJ(m,b,l)),q,t.N),n),B.q,n,n,new A.c8(n,n,s,r,n,n,B.V),n,n,n,B.ok,n,n,n)],o),B.Q,B.fh,B.S,n)
 l=A.cH(A.ay0(new A.atB(this.b,l),l.length,n,new A.atC(),!1),400,600)
-return A.awY(A.c([A.Da(B.XE,new A.atD(a),n)],o),l,r)},
+return A.awY(A.c([A.Da(B.XF,new A.atD(a),n)],o),l,r)},
 $S:115}
 A.atJ.prototype={
 $1(a){this.b.$1(new A.atH(this.a,a,this.c))},
@@ -85706,7 +85706,7 @@ s=A.cx(16)
 r=A.c([new A.b7(0,B.G,A.an(B.d.aC(25.5),B.a2.B()>>>16&255,B.a2.B()>>>8&255,B.a2.B()&255),B.co,10)],t.V)
 q=l.length
 q=q===0?B.Oe:A.ay0(new A.atY(l),q,B.vv,new A.atZ(),!0)
-n=A.qB(A.dv(A.c([B.Xn,B.cN,B.XB,B.cM,m,B.c3,A.cM(o,q,B.q,o,o,new A.c8(B.j,o,o,s,r,o,B.V),o,o,o,B.eX,o,o,1/0)],n),B.aN,B.E,B.S),B.ck,B.af)}return A.uL(o,B.d2,n)},
+n=A.qB(A.dv(A.c([B.Xn,B.cN,B.XC,B.cM,m,B.c3,A.cM(o,q,B.q,o,o,new A.c8(B.j,o,o,s,r,o,B.V),o,o,o,B.eX,o,o,1/0)],n),B.aN,B.E,B.S),B.ck,B.af)}return A.uL(o,B.d2,n)},
 a5D(){var s=null
 return A.nF(s,B.bm,!1,s,!0,B.y,s,A.rv(),s,s,s,s,s,s,2,A.LR(s,new A.dZ(4,A.cx(8),new A.aP(B.bH,1,B.u,-1)),s,s,s,s,s,s,!0,new A.dZ(4,A.cx(8),new A.aP(B.bH,1,B.u,-1)),s,s,s,s,s,B.j,!0,s,s,s,s,new A.dZ(4,A.cx(8),B.n_),s,s,s,s,s,s,s,s,s,"Cari nama barang...",s,s,s,s,s,s,s,s,s,!0,!0,s,B.kM,s,s,s,s,s,s,s,s,s,s,s,s),B.a1,!0,s,!0,s,!1,s,B.bb,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new A.atQ(this),s,s,s,!1,s,s,!1,s,!0,s,B.cj,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.ap,s,B.cv,s,s,s,s)},
 a5J(){var s=null,r=A.cx(8),q=A.oy(B.bH),p=this.r,o=t.fo
@@ -95420,11 +95420,11 @@ B.UO=new A.n(!0,B.fi,null,null,null,null,null,null,null,null,null,null,null,null
 B.Xi=new A.bG("Restock",null,B.UO,null,null,null,null,null,null)
 B.P1=new A.na("Restock",B.Xi,null,t.wI)
 B.Wh=new A.n(!0,B.aG,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XC=new A.bG("Kosong",null,B.Wh,null,null,null,null,null,null)
-B.P2=new A.na("Kosong",B.XC,null,t.wI)
+B.XD=new A.bG("Kosong",null,B.Wh,null,null,null,null,null,null)
+B.P2=new A.na("Kosong",B.XD,null,t.wI)
 B.W4=new A.n(!0,B.bn,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.Xs=new A.bG("Aman",null,B.W4,null,null,null,null,null,null)
-B.P3=new A.na("Aman",B.Xs,null,t.wI)
+B.Xt=new A.bG("Aman",null,B.W4,null,null,null,null,null,null)
+B.P3=new A.na("Aman",B.Xt,null,t.wI)
 B.P4=new A.ul(null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.P5=new A.uq(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.P6=new A.Bi(null,null,null,null,null,null,null)
@@ -95500,8 +95500,8 @@ B.MR=new A.kV(B.MM,1,1,0.7568627450980392,0.027450980392156862,B.e)
 B.I2=new A.ed(B.HU,null,B.MR,null,null)
 B.Am=new A.dC(8,null,null,null)
 B.W1=new A.n(!0,null,null,null,null,null,18,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.Xw=new A.bG("Status Sistem",null,B.W1,null,null,null,null,null,null)
-B.JC=s([B.I2,B.Am,B.Xw],t.p)
+B.Xx=new A.bG("Status Sistem",null,B.W1,null,null,null,null,null,null)
+B.JC=s([B.I2,B.Am,B.Xx],t.p)
 B.PP=new A.ql(B.aQ,B.E,B.S,B.Q,null,B.bO,null,0,B.JC,null)
 B.HG=new A.bP(58173,"MaterialIcons",!1)
 B.HY=new A.ed(B.HG,null,B.aa,null,null)
@@ -95512,8 +95512,8 @@ B.Hb=new A.zn(1,B.kE,B.Xq,null)
 B.JM=s([B.HY,B.Al,B.Hb],t.p)
 B.PQ=new A.ql(B.aQ,B.E,B.S,B.Q,null,B.bO,null,0,B.JM,null)
 B.I6=new A.ed(B.hG,28,B.aG,null,null)
-B.Xt=new A.bG("Konfirmasi Hapus",null,null,null,null,null,null,null,null)
-B.JN=s([B.I6,B.Am,B.Xt],t.p)
+B.Xu=new A.bG("Konfirmasi Hapus",null,null,null,null,null,null,null,null)
+B.JN=s([B.I6,B.Am,B.Xu],t.p)
 B.PR=new A.ql(B.aQ,B.E,B.S,B.Q,null,B.bO,null,0,B.JN,null)
 B.PS=new A.BX(1333)
 B.lr=new A.BX(2222)
@@ -95770,10 +95770,10 @@ B.RZ=new A.v_(null,null,null,null,null,null,null,null,null,null,null,null,null,n
 B.dq=new A.n(!0,B.j,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Xj=new A.bG("Barang berhasil dihapus",null,B.dq,null,null,null,null,null,null)
 B.S_=new A.lp(B.Xj,B.bn,null,null,null,null,null,null,null,null,null,null,null,B.d5,null,null,null,B.y,null)
-B.XG=new A.bG("Transaksi Berhasil Disimpan!",null,B.dq,null,null,null,null,null,null)
-B.S0=new A.lp(B.XG,B.bn,null,null,null,null,null,null,null,null,null,null,null,B.d5,null,null,null,B.y,null)
-B.XD=new A.bG("Perubahan berhasil disimpan!",null,B.dq,null,null,null,null,null,null)
-B.S1=new A.lp(B.XD,B.bn,null,null,null,null,null,null,null,null,null,null,null,B.d5,null,null,null,B.y,null)
+B.XH=new A.bG("Transaksi Berhasil Disimpan!",null,B.dq,null,null,null,null,null,null)
+B.S0=new A.lp(B.XH,B.bn,null,null,null,null,null,null,null,null,null,null,null,B.d5,null,null,null,B.y,null)
+B.XE=new A.bG("Perubahan berhasil disimpan!",null,B.dq,null,null,null,null,null,null)
+B.S1=new A.lp(B.XE,B.bn,null,null,null,null,null,null,null,null,null,null,null,B.d5,null,null,null,B.y,null)
 B.Av=new A.CF(0,"permissive")
 B.S2=new A.CF(1,"normal")
 B.S3=new A.CF(2,"forced")
@@ -96155,23 +96155,23 @@ B.Xn=new A.bG("Log Transaksi",null,B.iI,null,null,null,null,null,null)
 B.UV=new A.n(!0,B.P,null,null,null,null,null,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Xo=new A.bG("Input Transaksi",null,B.UV,null,null,null,null,null,null)
 B.Xp=new A.bG("Pilih Barang",null,B.ba,null,null,null,null,null,null)
-B.Xu=new A.bG("Simpan Perubahan",null,B.dq,null,null,null,null,null,null)
-B.Xv=new A.bG("Dashboard Utama",null,B.iI,null,null,null,null,null,null)
-B.Xx=new A.bG("Stok",null,B.ba,null,null,null,null,null,null)
-B.Xy=new A.bG("Kategori",null,B.ba,null,null,null,null,null,null)
-B.Xz=new A.bG("Status",null,B.ba,null,null,null,null,null,null)
-B.UF=new A.n(!0,B.j,null,null,null,null,16,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XA=new A.bG("Simpan Transaksi",null,B.UF,null,null,null,null,null,null)
-B.iH=new A.n(!0,B.a2,null,null,null,null,16,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XB=new A.bG("Pantau riwayat barang masuk dan keluar secara real-time.",null,B.iH,null,null,null,null,null,null)
-B.AU=new A.bG("Batal",null,B.iK,null,null,null,null,null,null)
-B.XE=new A.bG("Tutup",null,B.iK,null,null,null,null,null,null)
-B.XF=new A.bG("Nama Barang",null,B.ba,null,null,null,null,null,null)
-B.XH=new A.bG("Batas ROP",null,B.ba,null,null,null,null,null,null)
-B.V_=new A.n(!0,B.j,null,null,null,null,null,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XI=new A.bG("Hapus",null,B.V_,null,null,null,null,null,null)
 B.Uh=new A.n(!0,null,null,null,null,null,16,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XJ=new A.bG("Pengaturan EWS (Opsional)",null,B.Uh,null,null,null,null,null,null)
+B.Xs=new A.bG("Pengaturan EWS",null,B.Uh,null,null,null,null,null,null)
+B.Xv=new A.bG("Simpan Perubahan",null,B.dq,null,null,null,null,null,null)
+B.Xw=new A.bG("Dashboard Utama",null,B.iI,null,null,null,null,null,null)
+B.Xy=new A.bG("Stok",null,B.ba,null,null,null,null,null,null)
+B.Xz=new A.bG("Kategori",null,B.ba,null,null,null,null,null,null)
+B.XA=new A.bG("Status",null,B.ba,null,null,null,null,null,null)
+B.UF=new A.n(!0,B.j,null,null,null,null,16,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XB=new A.bG("Simpan Transaksi",null,B.UF,null,null,null,null,null,null)
+B.iH=new A.n(!0,B.a2,null,null,null,null,16,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XC=new A.bG("Pantau riwayat barang masuk dan keluar secara real-time.",null,B.iH,null,null,null,null,null,null)
+B.AU=new A.bG("Batal",null,B.iK,null,null,null,null,null,null)
+B.XF=new A.bG("Tutup",null,B.iK,null,null,null,null,null,null)
+B.XG=new A.bG("Nama Barang",null,B.ba,null,null,null,null,null,null)
+B.XI=new A.bG("Batas ROP",null,B.ba,null,null,null,null,null,null)
+B.V_=new A.n(!0,B.j,null,null,null,null,null,B.aj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XJ=new A.bG("Hapus",null,B.V_,null,null,null,null,null,null)
 B.XL=new A.bG("Kelola data barang utama, pantau ROP, dan cari item dengan cepat.",null,B.iH,null,null,null,null,null,null)
 B.XM=new A.bG("Manajemen Inventori",null,B.iI,null,null,null,null,null,null)
 B.XN=new A.bG("Pantau barang yang membutuhkan perhatian segera (Restock atau Kosong).",null,B.iH,null,null,null,null,null,null)
