@@ -85497,7 +85497,7 @@ r=t.p
 s=A.c([A.f4(A.c([l,A.eK(A.mJ(!1,p,!0,A.cM(p,A.fg(A.bv("+ Input Barang Baru",p,p,p,A.eV(p,p,m?B.j:B.a2,p,p,p,p,p,p,p,p,p,p,p,B.aj,p,p,!0,p,p,p,p,p,p,p,p),p,p),p,p),B.q,p,p,new A.c8(k,p,s,B.BT,p,p,B.V),p,p,p,B.oj,p,p,p),p,!0,p,p,p,p,p,p,p,p,p,p,new A.atO(q),p,p,p,p,p,p,p),1)],r),B.Q,B.E,B.S,p),B.cM],r)
 if(q.d){m=A.an(13,B.aa.B()>>>16&255,B.aa.B()>>>8&255,B.aa.B()&255)
 l=A.cx(8)
-s.push(A.dv(A.c([A.cM(p,B.PQ,B.q,p,p,new A.c8(m,p,A.oy(B.h0),l,p,p,B.V),p,p,p,B.hm,p,p,p),B.c3,q.N1("Nama Barang Baru","",B.kL,q.as),B.c3,q.N1("Kategori Barang","",B.oV,q.at),B.c3,q.xi("Stok Awal (Unit)","",B.oY,q.z,!0),B.c3,B.hi,B.cs,B.Xs,B.cs,A.f4(A.c([A.eK(q.xi("Lead Time (Hari)","",B.Hw,q.ax,!0),1),B.dp,A.eK(q.xi("Safety Stock","",B.HP,q.ay,!0),1)],r),B.Q,B.E,B.S,p)],r),B.aN,B.E,B.S))}else s.push(q.a5r())
+s.push(A.dv(A.c([A.cM(p,B.PQ,B.q,p,p,new A.c8(m,p,A.oy(B.h0),l,p,p,B.V),p,p,p,B.hm,p,p,p),B.c3,q.N1("Nama Barang Baru","",B.kL,q.as),B.c3,q.N1("Kategori Barang","",B.oV,q.at),B.c3,q.xi("Stok Awal","",B.oY,q.z,!0),B.c3,B.hi,B.cs,B.Xs,B.cs,A.f4(A.c([A.eK(q.xi("Lead Time (Hari)","",B.Hw,q.ax,!0),1),B.dp,A.eK(q.xi("Safety Stock","",B.HP,q.ay,!0),1)],r),B.Q,B.E,B.S,p)],r),B.aN,B.E,B.S))}else s.push(q.a5r())
 s.push(B.cM)
 m=A.a39(p,p,B.aa,p,p,p,p,p,p,p,p,p,p,p,new A.cG(A.cx(8),B.n),p,p,p,p,p)
 l=q.f
@@ -85764,7 +85764,7 @@ $0(){return this.a.r=this.b},
 $S:0}
 A.a52.prototype={
 $1(a){var s=null,r=this.a,q=r?B.nR:B.nY,p=A.cx(8),o=A.kN(r?B.oW:B.hG,B.j,s,32),n=t.p
-return A.N7(s,A.fn(!1,B.H,!0,s,A.cM(s,A.f4(A.c([o,B.dp,A.eK(A.dv(A.c([A.bv(r?"PERINGATAN STOK KOSONG!":"PERINGATAN RESTOCK (ROP)!",s,s,s,B.WX,s,s),B.Ao,A.bv('Barang "'+this.b+'" tersisa '+this.c+" unit.",s,s,s,B.Vd,s,s)],n),B.aN,B.E,B.bx),1)],n),B.Q,B.E,B.S,s),B.q,s,s,new A.c8(q,s,s,p,B.KF,s,B.V),s,s,s,B.hm,s,s,350),B.q,B.z,0,s,s,s,s,s,B.cn),s,s,s,24,24,s)},
+return A.N7(s,A.fn(!1,B.H,!0,s,A.cM(s,A.f4(A.c([o,B.dp,A.eK(A.dv(A.c([A.bv(r?"PERINGATAN STOK KOSONG!":"PERINGATAN RESTOCK (ROP)!",s,s,s,B.WX,s,s),B.Ao,A.bv('Barang "'+this.b+'" tersisa '+this.c+"! Segera Restock!",s,s,s,B.Vd,s,s)],n),B.aN,B.E,B.bx),1)],n),B.Q,B.E,B.S,s),B.q,s,s,new A.c8(q,s,s,p,B.KF,s,B.V),s,s,s,B.hm,s,s,350),B.q,B.z,0,s,s,s,s,s,B.cn),s,s,s,24,24,s)},
 $S:543}
 A.a53.prototype={
 $0(){this.a.eP(0)},
